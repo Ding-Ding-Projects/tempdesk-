@@ -806,3 +806,9 @@ A human implementation estimate remains pending. The release provides neither a 
 Review the product and verification scope before editing. Make a focused change, preserve unrelated work and document the exact verification performed. Keep credentials and deployment details out of source, logs and captures. See the [contribution guide](CONTRIBUTING.md) and [repository instructions](AGENTS.md).
 
 </details>
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
